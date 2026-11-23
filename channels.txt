@@ -475,11 +475,12 @@ IT1200003NR | Quantum Makers
 IT1200004E6 | H2O &amp; Friends
 IT16000070D | Sportface
 IT1700002R5 | NEW KPOP
+IT1700003KT | Manchester City
 IT18000033C | TV5 Monde Info
 IT18000058K | Rainy Day Vibes
 IT1800006P9 | Island Vibes
 IT18000076Y | Ocean Vibes
-IT1800008RR | Fall Vibes
+IT1800008RR | Winter Vibes
 IT18000098G | The Boat Show
 IT1900005OP | Cozy Vibes
 IT1900006GN | Storm Vibes
@@ -490,7 +491,6 @@ IT2100001EZ | NatureTime
 IT2100003OJ | Pingu
 IT2200001FW | Fireplace Vibes
 IT2200009F9 | Per Caso TV
-IT2200011IA | Masha e Orso
 IT23000034W | Al Jazeera
 IT2400001AE | Top Gear
 IT2500001IF | Cool Summer Channel
@@ -545,15 +545,20 @@ IT3700001R9 | Forensic Files
 IT3800001XM | Cine Natale
 IT3800003GX | Guardia Costiera
 IT3800005HI | Squadra Speciale
+IT38000067J | Derrick
 IT38000070T | Red Bull TV
 IT3900001EN | Sonic The Hedgehog
 IT39000028R | CJ ENM K-POP
 IT3900003FE | Hell's Kitchen
+IT3900005MJ | Juventus Play
 IT4000061Q | Un medico in famiglia
 IT4000089R | LBA Classics
+IT4100004W7 | Wild Italia
+IT4100005WD | Christmas Vibes
+IT4100006D3 | Holiday Fireplace Vibes
 IT4200001D8 | Golf Television
 IT4500001L4 | Squadra Speciale Cobra 11
-IT4600001JQ | Soap Latino
+IT4600001JQ | Storie
 IT480000143 | Teletubbies
 IT500002FD | Duri a morire
 IT500006GE | 70-80.it
@@ -567,9 +572,8 @@ IT600001L6 | Italian Fishing TV
 IT700004X4 | Pocoyo
 IT700005C9 | Studio Uno
 IT700007M3 | Yu-Gi-Oh!
-IT700008NG | Rolling Stones Takeover
+IT700008NG | ELEVN
 IT700009BQ | Space Live
-IT800001SW | Inuyasha
 IT800002CE | Motoretrò
 IT800003V4 | SuperTennis
 IT900001A7 | Mr Bean Animated
@@ -625,7 +629,6 @@ ITBC3000007XK | Salto Ostacoli
 ITBC35000016T | wedotv Big Stories
 ITBC3500002SJ | Teen Vee
 ITBC400001LX | Action Movie Channel
-ITBC4000028E | NBC News NOW
 ITBC400003Y7 | Brindiamo!
 ITBC400005TF | Adventure Sports TV
 ITBC4700001E6 | duckTV
@@ -654,7 +657,6 @@ ITBD3200005YA | Mutant X
 ITBD3200006F0 | Relic Hunter
 ITBD3200007SZ | DeAPlaneta Kids
 ITBD3600002PA | CNBC
-ITBD3700001TM | DATELINE 24/7
 ITBD4100001MG | Elisa di Rivombrosa
 ITBD41000054B | K-Drama+
 ITBD4100007LO | A Tavola
