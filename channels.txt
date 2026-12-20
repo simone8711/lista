@@ -1,10 +1,11 @@
--frisbee-.it | IT - -frisbee-
 1+1.Ukraine.ch | 1+1 Ukraine
 13eme.Rue.ch | 13eme Rue
 13th.Street.ch | 13th Street
 20.Mediaset.ch | 20 Mediaset
 20.it | 20
+20mediaset.it | IT - 20Mediaset
 27.Twentyseven.it | 27 Twentyseven
+27twentyseven.it | IT - 27Twentyseven
 2M.Monde.ch | 2M Monde
 3+.ch | 3+
 360.ch | 360
@@ -23,7 +24,6 @@ AB.3.ch | AB 3
 AB1.ch | AB1
 ABC.News.ch | ABC News
 ACI.Sport.Tv.it | ACI Sport Tv
-ACISportTv.it | IT - ACI Sport Tv
 ADRIA.MUSIC.TELEVISION.ch | ADRIA MUSIC TELEVISION
 ALF-TV.ch | ALF-TV
 ALMA.TV.ch | ALMA TV
@@ -31,7 +31,6 @@ ARCADIA.world.TV.ch | ARCADIA world TV
 ARD-alpha.ch | ARD-alpha
 ARD.Plus.(Logo.VOD).ch | ARD Plus (Logo VOD)
 ARD.Plus.Kids.(Logo.VOD).ch | ARD Plus Kids (Logo VOD)
-ATALANTA.SerieA | SERIEA - ATALANTA
 ATV.(TR).ch | ATV (TR)
 ATV..Albania.ch | ATV  Albania
 ATV.Avrupa.ch | ATV Avrupa
@@ -47,8 +46,6 @@ Al.Jazeera.English.ch | Al Jazeera English
 Al.Jazeera.Intl..HD.it | Al Jazeera Intl. HD
 Al.Jazeera.ch | Al Jazeera
 Al.Masriya.ch | Al Masriya
-AlJazeeraIntl.it | IT - Al Jazeera Intl.
-AlmaTV.it | IT - Alma TV
 Amazon.Prime.Video.ch | Amazon Prime Video
 Animal.Planet.D.ch | Animal Planet D
 Animaux.ch | Animaux
@@ -61,7 +58,6 @@ Arte.Deutsch.ch | Arte Deutsch
 Arte.Français.ch | Arte Français
 Atreseries.ch | Atreseries
 Auftanken.TV.ch | Auftanken TV
-Automoto.it | IT - Automoto
 BBC.Four.ch | BBC Four
 BBC.News.ch | BBC News
 BBC.One.ch | BBC One
@@ -76,29 +72,23 @@ BIKE.it | BIKE
 BN.2.ch | BN 2
 BN.Music.ch | BN Music
 BN.TV.Sat.ch | BN TV Sat
-BOLOGNA.SerieA | SERIEA - BOLOGNA
 BOM.Cine.ch | BOM Cine
 BR.ch | BR
 BVN.TV.ch | BVN TV
-BabyTV.it | IT - BabyTV
 Benin.TV.ch | Benin TV
 Bergblick.ch | Bergblick
 Bibel.TV.ch | Bibel TV
 Bike.Channel.ch | Bike Channel
-Blaze.it | IT - Blaze
 Bloomberg.TV.ch | Bloomberg TV
 Bloomberg.it | Bloomberg
 Bodensee.TV.ch | Bodensee TV
 Boing.I.ch | Boing I
 Boing.it | Boing
 BonGusto.ch | BonGusto
-Boomerang+1.it | IT - Boomerang +1
 Boomerang.+1.it | Boomerang +1
 Boomerang.F.ch | Boomerang F
 Boomerang.it | Boomerang
 CACCIA.e.Pesca.it | CACCIA e Pesca
-CACCIAePesca.it | IT - CACCIA e Pesca
-CAGLIARI.SerieA | SERIEA - CAGLIARI
 CANAL+.App.ch | CANAL+ App
 CANAL+.Cinema(s).ch | CANAL+ Cinema(s)
 CANAL+.Kids.ch | CANAL+ Kids
@@ -113,7 +103,6 @@ CARAC.2.ch | CARAC 2
 CARAC.3.ch | CARAC 3
 CARAC.4.ch | CARAC 4
 CARAC.5.ch | CARAC 5
-CARTOONITO.it | IT - CARTOONITO
 CBeebies.ch | CBeebies
 CCTV4.ch | CCTV4
 CGTN.Documentary.ch | CGTN Documentary
@@ -121,18 +110,13 @@ CGTN.ch | CGTN
 CN.Lego.days.it | CN Lego days
 CNBC.HD.it | CNBC HD
 CNBC.UK.ch | CNBC UK
-CNBC.it | IT - CNBC
 CNEWS.ch | CNEWS
 CNN.Intl..it | CNN Intl.
 CNN.Türk.ch | CNN Türk
 CNN.ch | CNN
-CNNIntl.it | IT - CNN Intl.
-COMO.SerieA | SERIEA - COMO
-CREMONESE.SerieA | SERIEA - CREMONESE
 CSTAR.F.ch | CSTAR F
 CT24.ch | CT24
 Caccia.e.PESCA.it | Caccia e PESCA
-CacciaePESCA.it | IT - Caccia e PESCA
 Camera.dei.Deputati.ch | Camera dei Deputati
 Canal+.Box.Office.ch | Canal+ Box Office
 Canal+.Docs.ch | Canal+ Docs
@@ -150,13 +134,10 @@ Canal.Sur.Andalucía.ch | Canal Sur Andalucía
 Canale.5.ch | Canale 5
 Canale.5.it | Canale 5
 Canale.Italia.ch | Canale Italia
-Canale5.it | IT - Canale 5
-Cartoon+1.it | IT - Cartoon +1
 Cartoon.Network.D.ch | Cartoon Network D
 Cartoon.Network.F.ch | Cartoon Network F
 Cartoon.Network.it | Cartoon Network
 Cartoon.TV.ch | Cartoon TV
-CartoonNetwork.it | IT - Cartoon Network
 Cartoonito.D.ch | Cartoonito D
 Cartoonito.F.ch | Cartoonito F
 Cartoonito.it | Cartoonito
@@ -175,17 +156,13 @@ Ciné+.family.ch | Ciné+ family
 Ciné+.festival.ch | Ciné+ festival
 Class.CNBC.it | Class CNBC
 Class.TV.Moda.ch | Class TV Moda
-ClassCNBC.it | IT - Class CNBC
 Classica.HD.it | Classica HD
-Classica.it | IT - Classica
 Clubland.TV.ch | Clubland TV
 Comedie!+.ch | Comedie!+
-Comedy+1.it | IT - Comedy +1
 Comedy.+1.it | Comedy +1
 Comedy.Central.F.ch | Comedy Central F
 Comedy.Central.ch | Comedy Central
 Comedy.Central.it | Comedy Central
-ComedyCentral.it | IT - Comedy Central
 Crime.+.Investigation.D.ch | Crime + Investigation D
 Crime.District.ch | Crime District
 Crime.Time.ch | Crime Time
@@ -195,106 +172,8 @@ Curiosity.Channel.ch | Curiosity Channel
 DAZN.1.it.it | DAZN 1
 DAZN.2.it.it | DAZN 2
 DAZN.ch | DAZN
-DAZN1.it | IT - DAZN 1
-DAZN10.it | IT - DAZN 10
-DAZN100.it | IT - DAZN 100
-DAZN11.it | IT - DAZN 11
-DAZN12.it | IT - DAZN 12
-DAZN13.it | IT - DAZN 13
-DAZN14.it | IT - DAZN 14
-DAZN15.it | IT - DAZN 15
-DAZN16.it | IT - DAZN 16
-DAZN17.it | IT - DAZN 17
-DAZN18.it | IT - DAZN 18
-DAZN19.it | IT - DAZN 19
-DAZN2.it | IT - DAZN 2
-DAZN20.it | IT - DAZN 20
-DAZN21.it | IT - DAZN 21
-DAZN22.it | IT - DAZN 22
-DAZN23.it | IT - DAZN 23
-DAZN24.it | IT - DAZN 24
-DAZN25.it | IT - DAZN 25
-DAZN26.it | IT - DAZN 26
-DAZN27.it | IT - DAZN 27
-DAZN28.it | IT - DAZN 28
-DAZN29.it | IT - DAZN 29
-DAZN3.it | IT - DAZN 3
-DAZN30.it | IT - DAZN 30
-DAZN31.it | IT - DAZN 31
-DAZN32.it | IT - DAZN 32
-DAZN33.it | IT - DAZN 33
-DAZN34.it | IT - DAZN 34
-DAZN35.it | IT - DAZN 35
-DAZN36.it | IT - DAZN 36
-DAZN37.it | IT - DAZN 37
-DAZN38.it | IT - DAZN 38
-DAZN39.it | IT - DAZN 39
 DAZN4.it | DAZN4
-DAZN40.it | IT - DAZN 40
-DAZN41.it | IT - DAZN 41
-DAZN42.it | IT - DAZN 42
-DAZN43.it | IT - DAZN 43
-DAZN44.it | IT - DAZN 44
-DAZN45.it | IT - DAZN 45
-DAZN46.it | IT - DAZN 46
-DAZN47.it | IT - DAZN 47
-DAZN48.it | IT - DAZN 48
-DAZN49.it | IT - DAZN 49
 DAZN5.it | DAZN5
-DAZN50.it | IT - DAZN 50
-DAZN51.it | IT - DAZN 51
-DAZN52.it | IT - DAZN 52
-DAZN53.it | IT - DAZN 53
-DAZN54.it | IT - DAZN 54
-DAZN55.it | IT - DAZN 55
-DAZN56.it | IT - DAZN 56
-DAZN57.it | IT - DAZN 57
-DAZN58.it | IT - DAZN 58
-DAZN59.it | IT - DAZN 59
-DAZN6.it | IT - DAZN 6
-DAZN60.it | IT - DAZN 60
-DAZN61.it | IT - DAZN 61
-DAZN62.it | IT - DAZN 62
-DAZN63.it | IT - DAZN 63
-DAZN64.it | IT - DAZN 64
-DAZN65.it | IT - DAZN 65
-DAZN66.it | IT - DAZN 66
-DAZN67.it | IT - DAZN 67
-DAZN68.it | IT - DAZN 68
-DAZN69.it | IT - DAZN 69
-DAZN7.it | IT - DAZN 7
-DAZN70.it | IT - DAZN 70
-DAZN71.it | IT - DAZN 71
-DAZN72.it | IT - DAZN 72
-DAZN73.it | IT - DAZN 73
-DAZN74.it | IT - DAZN 74
-DAZN75.it | IT - DAZN 75
-DAZN76.it | IT - DAZN 76
-DAZN77.it | IT - DAZN 77
-DAZN78.it | IT - DAZN 78
-DAZN79.it | IT - DAZN 79
-DAZN8.it | IT - DAZN 8
-DAZN80.it | IT - DAZN 80
-DAZN81.it | IT - DAZN 81
-DAZN82.it | IT - DAZN 82
-DAZN83.it | IT - DAZN 83
-DAZN84.it | IT - DAZN 84
-DAZN85.it | IT - DAZN 85
-DAZN86.it | IT - DAZN 86
-DAZN87.it | IT - DAZN 87
-DAZN88.it | IT - DAZN 88
-DAZN89.it | IT - DAZN 89
-DAZN9.it | IT - DAZN 9
-DAZN90.it | IT - DAZN 90
-DAZN91.it | IT - DAZN 91
-DAZN92.it | IT - DAZN 92
-DAZN93.it | IT - DAZN 93
-DAZN94.it | IT - DAZN 94
-DAZN95.it | IT - DAZN 95
-DAZN96.it | IT - DAZN 96
-DAZN97.it | IT - DAZN 97
-DAZN98.it | IT - DAZN 98
-DAZN99.it | IT - DAZN 99
 DF1.ch | DF1
 DM.Sat.TV.ch | DM Sat TV
 DMAX.HD..170.it | DMAX HD  170
@@ -307,29 +186,23 @@ DOKUSAT.ch | DOKUSAT
 DW.Englisch.ch | DW Englisch
 Das.Erste.ch | Das Erste
 Daystar.ch | Daystar
-Dazn1Linear.it | IT - Dazn 1 - Linear
 De.Pelicula.ch | De Pelicula
 DeAJunior.it | DeAJunior
-DeAKids+1.it | IT - DeAKids +1
 DeAKids.+1.it | DeAKids +1
 DeAKids.it | DeAKids
 Deejay.TV.ch | Deejay TV
 Deejay.TV.it | Deejay TV
-DeejayTV.it | IT - Deejay TV
 Deluxe.Dance.by.Kontor.ch | Deluxe Dance by Kontor
 Deluxe.Music.ch | Deluxe Music
 Deluxe.Rap.ch | Deluxe Rap
 Deutscher.Bundestag.ch | Deutscher Bundestag
 Diaspora.TV.Switzerland.ch | Diaspora TV Switzerland
 Digi.24.ch | Digi 24
-Discovery+1.it | IT - Discovery +1
 Discovery.+1.it | Discovery +1
 Discovery.Channel.D.ch | Discovery Channel D
 Discovery.Channel.I.ch | Discovery Channel I
 Discovery.Channel.it | Discovery Channel
 Discovery.F.ch | Discovery F
-Discovery.it | IT - Discovery
-DiscoverySci.it | IT - Discovery Sci
 Disney+.ch | Disney+
 Disney.Channel.D.ch | Disney Channel D
 Disney.Channel.F.ch | Disney Channel F
@@ -343,7 +216,6 @@ ERT.World.ch | ERT World
 EU.Parliament+.ch | EU Parliament+
 EU.Parliament.ch | EU Parliament
 Emilia.Romagna.24.it | Emilia Romagna 24
-EmiliaRomagna24.it | IT - Emilia Romagna 24
 English.Club.TV.ch | English Club TV
 Enter-Film.ch | Enter-Film
 Epic.Drama.ch | Epic Drama
@@ -370,15 +242,10 @@ Eurosport.2.F.ch | Eurosport 2 F
 Eurosport.2.I.ch | Eurosport 2 I
 Eurosport.2.Italia.it | Eurosport 2 Italia
 Eurosport.Italia.it | Eurosport Italia
-Eurosport.it | IT - Eurosport
-Eurosport2.it | IT - Eurosport 2
 Explore.(Logo.VOD).ch | Explore (Logo VOD)
 Explorer.HD.Channel.it | Explorer HD Channel
-ExplorerChannel.it | IT - Explorer Channel
-FIORENTINA.SerieA | SERIEA - FIORENTINA
 Fashion.TV.ch | Fashion TV
 Fashion.TV.it | Fashion TV
-FashionTV.it | IT - Fashion TV
 Fax.News.ch | Fax News
 Film.Four.ch | Film Four
 First.Channel.ch | First Channel
@@ -389,14 +256,9 @@ Food.Network.E.ch | Food Network E
 Food.Network.HD..417.it | Food Network HD  417
 Food.Network.IT.ch | Food Network IT
 Food.Network.it | Food Network
-FoodNetwork.it | IT - Food Network
-Fox+1.it | IT - Fox +1
 Fox.Business.it | Fox Business
 Fox.News.ch | Fox News
 Fox.News.it | Fox News
-Fox.it | IT - Fox
-FoxBusiness.it | IT - Fox Business
-FoxNews.it | IT - Fox News
 France.2.ch | France 2
 France.24.English.HD.it | France 24 English HD
 France.24.English.ch | France 24 English
@@ -405,24 +267,19 @@ France.24.ch | France 24
 France.3.ch | France 3
 France.4.ch | France 4
 France.5.ch | France 5
-France24English.it | IT - France 24 English
-France24Francais.it | IT - France 24 Francais
 FreeDOM.ch | FreeDOM
 Frisbee.ch | Frisbee
 Frisbee.it | Frisbee
 Fun.Box.Ultra.ch | Fun Box Ultra
 GB.News.ch | GB News
-GENOA.SerieA | SERIEA - GENOA
 GEO.Television.ch | GEO Television
 GF.VIP.-.Regia.1.it | GF VIP - Regia 1
 GF.VIP.-.Regia.2.it | GF VIP - Regia 2
 GF.VIP.-.Un’ora.fa.it | GF VIP - Un’ora fa
 GIALLO.HD..167.it | GIALLO HD  167
-GIALLO.it | IT - GIALLO
 GOLF+.ch | GOLF+
 GVAX.Latino.TV.ch | GVAX Latino TV
 Gambero.Rosso.HD.it | Gambero Rosso HD
-GamberoRosso.it | IT - Gambero Rosso
 Game.One.ch | Game One
 Game.TV.ch | Game TV
 Genève.Région.Television/TéléVersoix.ch | Genève Région Television/TéléVersoix
@@ -435,7 +292,6 @@ Great!.Romance.ch | Great! Romance
 Great!.movies.action.ch | Great! movies action
 Great!.movies.ch | Great! movies
 Gulli.ch | Gulli
-HELLASVERONA.SerieA | SERIEA - HELLAS VERONA
 HGTV.HD..418.it | HGTV HD  418
 HGTV.it | HGTV
 HR.ch | HR
@@ -449,7 +305,6 @@ Hayatovci.ch | Hayatovci
 Heimatkanal.ch | Heimatkanal
 Helvetia.One.TV.ch | Helvetia One TV
 Hip.Trips.ch | Hip Trips
-History+1.it | IT - History +1
 History.+1.it | History +1
 History.IT.ch | History IT
 History.ch | History
@@ -458,12 +313,10 @@ Home.&amp;.Garden.TV.IT.ch | Home &amp; Garden TV IT
 Home.&amp;.Garden.TV.ch | Home &amp; Garden TV
 Hope.TV.ch | Hope TV
 Horse.TV.HD.it | Horse TV HD
-HorseTV.it | IT - Horse TV
 Höhenrausch.ch | Höhenrausch
 I-TV.ch | I-TV
 ICI.MEDIA.SPORTS.ch | ICI MEDIA SPORTS
 INPLUS.ch | INPLUS
-INTER.SerieA | SERIEA - INTER
 INULTRA.ch | INULTRA
 IRIS.ch | IRIS
 IT1000001YA | SMTOWN
@@ -672,7 +525,6 @@ Info.TV.Davos.Klosters.ch | Info TV Davos Klosters
 Inhouse.Channel.ch | Inhouse Channel
 Inter.TV.ch | Inter TV
 Inter.TV.it | Inter TV
-InterTV.it | IT - Inter TV
 Iris.it | Iris
 Israel+.ch | Israel+
 Italia.1.ch | Italia 1
@@ -680,11 +532,7 @@ Italia.1.it | Italia 1
 Italia.2.ch | Italia 2
 Italia.2.it | Italia 2
 Italia.Channel.ch | Italia Channel
-Italia1.it | IT - Italia 1
-Italia2.it | IT - Italia 2
-ItalianFishingTV.it | IT - Italian Fishing TV
 J-One.ch | J-One
-JUVENTUS.SerieA | SERIEA - JUVENTUS
 Just.Cooking.ch | Just Cooking
 Just.fishing.ch | Just.fishing
 K-TV.ch | K-TV
@@ -705,8 +553,6 @@ L&apos;Equipe.ch | L&apos;Equipe
 LA7.CINEMA.it | LA7 CINEMA
 LA7.HD.it | LA7 HD
 LA7D.it | LA7D
-LAZIO.SerieA | SERIEA - LAZIO
-LECCE.SerieA | SERIEA - LECCE
 La.5.it | La 5
 La.7.ch | La 7
 La.7d.ch | La 7d
@@ -714,11 +560,7 @@ La.Chaine.Info.-.LCI.ch | La Chaine Info - LCI
 La.Chaîne.parlementaire.ch | La Chaîne parlementaire
 La.Télé.ch | La Télé
 La5.ch | La5
-La5.it | IT - La 5
-La7.it | IT - La7
-La7D.it | IT - La7D
 Las.Estrellas.ch | Las Estrellas
-LazioStyleCh.it | IT - Lazio Style Ch
 Lilo.TV.ch | Lilo TV
 Loly.TV.ch | Loly TV
 Love.Nature.4K.ch | Love Nature 4K
@@ -731,13 +573,10 @@ MCM.Top.ch | MCM Top
 MCM.ch | MCM
 MDR.ch | MDR
 MGGTV.ch | MGGTV
-MILAN.SerieA | SERIEA - MILAN
 MTV.France.ch | MTV France
 MTV.HD.it | MTV HD
 MTV.Music.it | MTV Music
 MTV.ch | MTV
-MTV.it | IT - MTV
-MTVMusic.it | IT - MTV Music
 Mangas.ch | Mangas
 Marco.Polo.ch | Marco Polo
 Max.TV.ch | Max TV
@@ -746,21 +585,16 @@ Mediaset.Extra.it | Mediaset Extra
 Mediaset.Italia.-.America.it | Mediaset Italia - America
 Mediaset.Italia.-.Australia.e.Asia.it | Mediaset Italia - Australia e Asia
 Mediaset.Italia.-.Europa.e.Africa.it | Mediaset Italia - Europa e Africa
-Mediaset20.it | IT - 20 Mediaset
-Mediaset27Twentyseven.it | IT - Mediaset 27 Twentyseven
-MediasetExtra.it | IT - Mediaset Extra
 MelodieTV.ch | MelodieTV
 Melody.ch | Melody
 Mezzo.Live.ch | Mezzo Live
 Mezzo.ch | Mezzo
 Milan.TV.it | Milan TV
-MilanTV.it | IT - Milan TV
 More.4.ch | More 4
 More.Than.Sports.TV.ch | More Than Sports TV
 Motor.Trend.HD..419.it | Motor Trend HD  419
 Motor.Trend.ch | Motor Trend
 Motor.Trend.it | Motor Trend
-MotorTrend.it | IT - Motor Trend
 Motorvision.TV.France.ch | Motorvision.TV France
 Motorvision.TV.ch | Motorvision TV
 Museum.TV.4K.ch | Museum TV 4K
@@ -787,30 +621,21 @@ MySports.EDGE.ch | MySports EDGE
 MySports.Eins.ch | MySports Eins
 MySports.Un.ch | MySports Un
 N24.Doku.ch | N24 Doku
-NAPOLI.SerieA | SERIEA - NAPOLI
 NDR.ch | NDR
 NHK.World.Japan.ch | NHK World Japan
 NHK.World.TV.HD.it | NHK World TV HD
 NOVE.HD..149.it | NOVE HD  149
 NOVE.ch | NOVE
-NOVE.it | IT - NOVE
 NRTV.ch | NRTV
-NatGeoWild+1.it | IT - NatGeo Wild +1
-NatGeoWild.it | IT - NatGeo Wild
 National.Geographic.D.ch | National Geographic D
 National.Geographic.F.ch | National Geographic F
 National.Geographic.Wild.D.ch | National Geographic Wild D
 National.Geographic.Wild.F.ch | National Geographic Wild F
-NationalGeo+1.it | IT - NationalGeo +1
-NationalGeo.it | IT - NationalGeo
 Netflix.ch | Netflix
 Network-TV.ch | Network-TV
 Nick.Jr..+1.it | Nick Jr. +1
 Nick.Jr..ch | Nick Jr.
 Nick.Jr.it | Nick Jr
-NickJr+1.it | IT - Nick Jr +1
-NickJr.it | IT - Nick Jr
-Nickelodeon+1.it | IT - Nickelodeon +1
 Nickelodeon.+1.it | Nickelodeon +1
 Nickelodeon.ch | Nickelodeon
 Nickelodeon.it | Nickelodeon
@@ -834,9 +659,7 @@ One.Music.Television.ch | One Music Television
 One.Terra.ch | One Terra
 One.ch | One
 OstWest.ch | OstWest
-PARMA.SerieA | SERIEA - PARMA
 PBS.America.ch | PBS America
-PISA.SerieA | SERIEA - PISA
 Paramount+.ch | Paramount+
 Paramount.F.ch | Paramount F
 Parole.di.Vita.ch | Parole di Vita
@@ -860,11 +683,6 @@ Planète+.ch | Planète+
 Polar+.ch | Polar+
 Premium.Shopping.ch | Premium Shopping
 Pretty.TV.ch | Pretty TV
-Primafila1.it | IT - Primafila 1
-Primafila2.it | IT - Primafila 2
-Primafila3.it | IT - Primafila 3
-Primafila4.it | IT - Primafila 4
-Primafila5.it | IT - Primafila 5
 Pro.TV.International.ch | Pro TV International
 ProSieben.MAXX.ch | ProSieben MAXX
 ProSieben.ch | ProSieben
@@ -874,12 +692,9 @@ Quest.ch | Quest
 R101tv.it | R101tv
 R9.Österreich.ch | R9 Österreich
 RADIOFRECCIA.HD.it | RADIOFRECCIA HD
-RADIOFRECCIA.it | IT - RADIOFRECCIA
 RADIONORBA.TV.it | RADIONORBA TV
-RADIONORBATV.it | IT - RADIONORBA TV
 RAI.Italia.ch | RAI Italia
 RAI.Sport...227.it | RAI Sport   227
-RAISport.it | IT - RAI Sport
 RBB.ch | RBB
 RFM.TV.ch | RFM TV
 RIC.TV.ch | RIC TV
@@ -887,12 +702,8 @@ RIK.Sat.ch | RIK Sat
 RMC.Découverte.ch | RMC Découverte
 RMC.Story.ch | RMC Story
 RMC.it | RMC
-ROMA.SerieA | SERIEA - ROMA
 RSI.LA.2.ch | RSI LA 2
 RSI.La.1.ch | RSI La 1
-RSILA1.it | IT - RSI LA 1
-RSILA2.it | IT - RSI LA 2
-RTDoc.it | IT - RT Doc
 RTK.1.ch | RTK 1
 RTL.102.5.HD.it | RTL 102.5 HD
 RTL.102.5.TV.ch | RTL 102.5 TV
@@ -902,7 +713,6 @@ RTL.Living.ch | RTL Living
 RTL.Passion.ch | RTL Passion
 RTL.ZWEI.ch | RTL ZWEI
 RTL.ch | RTL
-RTL1025.it | IT - RTL 102.5
 RTL9.ch | RTL9
 RTLup.ch | RTLup
 RTP.3.ch | RTP 3
@@ -922,9 +732,6 @@ Radio.Italia.TV.ch | Radio Italia TV
 Radio.Italia.Trend.Tv.HD.it | Radio Italia Trend Tv HD
 Radio.Pilatus.TV.ch | Radio Pilatus TV
 Radio.Ticino.Channel.ch | Radio Ticino Channel
-RadioItaliaTV.it | IT - Radio Italia TV
-RadioItaliaTrendTv.it | IT - Radio Italia Trend Tv
-RadioMonteCarlo.it | IT - Radio Monte Carlo
 Radionorba.TV.ch | Radionorba TV
 Rai.1.HD..101.it | Rai 1 HD  101
 Rai.1.ch | Rai 1
@@ -957,31 +764,25 @@ Rai4.it | Rai4
 Rai5.it | Rai5
 RaiGulp.it | RaiGulp
 RaiMovie.it | RaiMovie
-RaiNews.it | IT - Rai News
 RaiNews24.it | RaiNews24
 RaiPremium.it | RaiPremium
 RaiRadio2.it | RaiRadio2
 RaiScuola.it | RaiScuola
 RaiSport.it | RaiSport
-RaiSport1.it | IT - Rai Sport 1
 RaiStoria.it | RaiStoria
 RaiYoyo.it | RaiYoyo
 Real.Time.HD..160.it | Real Time HD  160
 Real.Time.ch | Real Time
 Real.Time.it | Real Time
-RealTime.it | IT - Real Time
 Record.TV.ch | Record TV
 Rete.4.ch | Rete 4
 Rete.4.it | Rete 4
 Rete.55.ch | Rete 55
-Rete4.it | IT - Rete 4
 Rheinwelten.TV.ch | Rheinwelten TV
 Rhône.TV.ch | Rhône TV
-RomaTV.it | IT - Roma TV
 Romance.TV.ch | Romance TV
 Rudaw.TV.ch | Rudaw TV
 S1.ch | S1
-SASSUOLO.SerieA | SERIEA - SASSUOLO
 SAT.1.GOLD.ch | SAT.1 GOLD
 SAT.1.ch | SAT.1
 SHf.-.Schaffhauser.Fernsehen.ch | SHf - Schaffhauser Fernsehen
@@ -1000,7 +801,6 @@ SWR.ch | SWR
 SYLT1.ch | SYLT1
 San.Marino.RTV.ch | San Marino RTV
 San.Marino.RTV.it | San Marino RTV
-SanMarinoRTV.it | IT - San Marino RTV
 Schlager.Deluxe.ch | Schlager Deluxe
 Schlagerparadies.TV.ch | Schlagerparadies TV
 Science.&amp;.Vie.ch | Science &amp; Vie
@@ -1099,65 +899,11 @@ Sky.Uno.+..it | Sky Uno +
 Sky.Uno.+.it | Sky Uno +
 Sky.Uno.it | Sky Uno
 Sky.Voices.it | Sky Voices
-SkyArte+1.it | IT - Sky Arte +1
-SkyArte.it | IT - Sky Arte
-SkyAtlantic+1.it | IT - Sky Atlantic +1
-SkyAtlantic.it | IT - Sky Atlantic
-SkyCinemaAction.it | IT - Sky Cinema Action
-SkyCinemaCollection.it | IT - Sky Cinema Collection
-SkyCinemaComedy.it | IT - Sky Cinema Comedy
-SkyCinemaDrama.it | IT - Sky Cinema Drama
-SkyCinemaDue+24.it | IT - Sky Cinema Due +24
-SkyCinemaDue.it | IT - Sky Cinema Due
-SkyCinemaFamily.it | IT - Sky Cinema Family
-SkyCinemaRomance.it | IT - Sky Cinema Romance
-SkyCinemaSuspense.it | IT - Sky Cinema Suspense
-SkyCinemaUno+24.it | IT - Sky Cinema Uno +24
-SkyCinemaUno.it | IT - Sky Cinema Uno
-SkyCrime.it | IT - Sky Crime
-SkyDocumentaries+1.it | IT - Sky Documentaries +1
-SkyDocumentaries.it | IT - Sky Documentaries
-SkyInvestigation.it | IT - Sky Investigation
-SkyInvestigationMaratone.it | IT - Sky Investigation Maratone
-SkyMeteo24.it | IT - Sky Meteo24
-SkyNature.it | IT - Sky Nature
-SkyNews.it | IT - Sky News
-SkySerie+1.it | IT - Sky Serie +1
-SkySerie.it | IT - Sky Serie
-SkySport.it | IT - Sky Sport
-SkySport24.it | IT - Sky Sport24
-SkySport251.it | IT - Sky Sport 251
-SkySport252.it | IT - Sky Sport 252
-SkySport253.it | IT - Sky Sport 253
-SkySport254.it | IT - Sky Sport 254
-SkySport255.it | IT - Sky Sport 255
-SkySport256.it | IT - Sky Sport 256
-SkySport257.it | IT - Sky Sport 257
-SkySport258.it | IT - Sky Sport 258
-SkySport259.it | IT - Sky Sport 259
-SkySport260.it | IT - Sky Sport 260
-SkySport261.it | IT - Sky Sport 261
-SkySport4K.it | IT - Sky Sport 4K
-SkySportArena.it | IT - Sky Sport Arena
-SkySportCalcio.it | IT - Sky Sport Calcio
-SkySportF1.it | IT - Sky Sport F1
-SkySportGolf.it | IT - Sky Sport Golf
-SkySportLegend.it | IT - Sky Sport Legend
-SkySportMax.it | IT - Sky Sport Max
-SkySportMotoGP.it | IT - Sky Sport MotoGP
-SkySportNBA.it | IT - Sky Sport NBA
-SkySportTennis.it | IT - Sky Sport Tennis
-SkySportUno.it | IT - Sky Sport Uno
-SkyTG24.it | IT - Sky TG24
-SkyUno+.it | IT - Sky Uno +
-SkyUno+1.it | IT - Sky Uno +1
-SkyUno.it | IT - Sky Uno
 Solocalcio.it.it | Solocalcio
 Spiegel.Geschichte.ch | Spiegel Geschichte
 Sport1.ch | Sport1
 Sportdigital1+.ch | Sportdigital1+
 Sportitalia.HD.it | Sportitalia HD
-Sportitalia.it | IT - Sport Italia
 Star.TV.ch | Star TV
 Stimmungsgarten.TV.ch | Stimmungsgarten TV
 Stingray.Classica.D.ch | Stingray Classica D
@@ -1171,7 +917,6 @@ Super!.it | Super!
 Super.RTL.ch | Super RTL
 SuperTennis.HD.it | SuperTennis HD
 SuperTennis.TV.ch | SuperTennis TV
-SuperTennis.it | IT - SuperTennis
 Swiss.Sport.TV.ch | Swiss Sport TV
 Syfy.D.ch | Syfy D
 Syfy.F.ch | Syfy F
@@ -1185,16 +930,12 @@ TG.NORBA.24.it | TG NORBA 24
 TG24PrimoPiano.it | TG24PrimoPiano
 TGCom.it | TGCom
 TGCom24.ch | TGCom24
-TGNORBA24.it | IT - TG NORBA 24
 TGRT.EU.ch | TGRT EU
 TLC.F.ch | TLC F
 TLC.ch | TLC
 TMC.ch | TMC
 TOPcrime.HD..168.it | TOPcrime HD  168
-TOPcrime.it | IT - TOPcrime
-TORINO.SerieA | SERIEA - TORINO
 TRM.h24.it | TRM h24
-TRMh24.it | IT - TRM h24
 TRT.Belgesel.ch | TRT Belgesel
 TRT.Kurdi.ch | TRT Kurdi
 TRT.Müzik.ch | TRT Müzik
@@ -1212,7 +953,6 @@ TV.Rheintal.ch | TV Rheintal
 TV.Romania.International.ch | TV Romania International
 TV.Südostschweiz.ch | TV Südostschweiz
 TV2000.ch | TV2000
-TV2000.it | IT - TV2000
 TV24.ch | TV24
 TV25.ch | TV25
 TV5.MONDE.EUROPE.ch | TV5 MONDE EUROPE
@@ -1221,7 +961,6 @@ TV8.HD.it | TV8 HD
 TV8.Int..ch | TV8 Int.
 TV8.Mont.Blanc.ch | TV8 Mont Blanc
 TV8.ch | TV8
-TV8.it | IT - TV8
 TVCG.MNE.ch | TVCG MNE
 TVE.Internacional.ch | TVE Internacional
 TVI.Internacional.ch | TVI Internacional
@@ -1254,7 +993,6 @@ Televisión.de.Galicia.ch | Televisión de Galicia
 Televista.ch | Televista
 Test.Italia.ch | Test Italia
 Teve.1.ch | Teve 1
-TgCom24.it | IT - TgCom24
 The.Filmclub.ch | The Filmclub
 Tiji.ch | Tiji
 Tlnovelas.ch | Tlnovelas
@@ -1264,7 +1002,6 @@ Top.Channel.ch | Top Channel
 Top.Crime.ch | Top Crime
 Top.Crime.it | Top Crime
 Top.News.ch | Top News
-TorinoChannel.it | IT - Torino Channel
 Toute.l&apos;Histoire.ch | Toute l&apos;Histoire
 Trace.Caribbean.ch | Trace Caribbean
 Trace.Latina.ch | Trace Latina
@@ -1278,17 +1015,14 @@ Télétoon+.ch | Télétoon+
 U&amp;Dave.ch | U&amp;Dave
 U&amp;Drama.ch | U&amp;Drama
 U&amp;Yesterday.ch | U&amp;Yesterday
-UDINESE.SerieA | SERIEA - UDINESE
 UHD1.by.ASTRA.ch | UHD1 by ASTRA
 UniNettuno.University.TV.ch | UniNettuno University TV
-UnireSat.it | IT - UnireSat
 Universal.TV.ch | Universal TV
 Ushuaia.TV.ch | Ushuaia TV
 Utsav.Gold.ch | Utsav Gold
 Utsav.Plus.ch | Utsav Plus
 V+TVI.ch | V+TVI
 VALUE.24.TV.it | VALUE 24 TV
-VH1.it | IT - VH1
 VOX.ch | VOX
 VOXup.ch | VOXup
 Video.Italia.TV.ch | Video Italia TV
@@ -1305,7 +1039,6 @@ Warner.TV.Serie.ch | Warner TV Serie
 Warner.TV.ch | Warner TV
 Warner.TV.it | Warner TV
 WarnerTV.Next.ch | WarnerTV Next
-WarnerTV.it | IT - Warner TV
 Welt.der.Wunder.TV.ch | Welt der Wunder TV
 Wetter.TV.ch | Wetter.TV
 Xplore.ch | Xplore
@@ -1315,15 +1048,13 @@ ZDF.select.(Logo.VOD).ch | ZDF select (Logo VOD)
 ZDFinfo.ch | ZDFinfo
 ZDFneo.ch | ZDFneo
 ZDFtivi.select.(Logo.VOD).ch | ZDFtivi select (Logo VOD)
-ZONADAZN.it | IT - ZONA DAZN
-ZONADAZN2.it | IT - ZONA DAZN 2
-ZONADAZN3.it | IT - ZONA DAZN 3
-ZONADAZN4.it | IT - ZONA DAZN 4
-ZONADAZN5.it | IT - ZONA DAZN 5
 Zico.TV.ch | Zico TV
 Zwei.Music.Television.ch | Zwei Music Television
+aljazeera.al | IT - Al Jazeera Intl
 auto.motor.sport.ch | auto motor sport
 auto.motor.und.sport.ch | auto motor und sport
+automoto.it | IT - Automoto
+bloomberg.it | IT - Bloomberg
 blue.Action.ch | blue Action
 blue.Event.D.1.ch | blue Event D 1
 blue.Event.F.1.ch | blue Event F 1
@@ -1392,28 +1123,177 @@ blue.Sport.F.ch | blue Sport F
 blue.Stars.ch | blue Stars
 blue.Zoom.D.ch | blue Zoom D
 blue.Zoom.F.ch | blue Zoom F
+boomerang.it | IT - Boomerang
+cacciaepesca.it | IT - CACCIA e Pesca
+canale5.it | IT - Canale 5
 cartoonito.I.ch | cartoonito I
+cartoonito.it | IT - Cartoonito
+cartoonnetwork.it | IT - Cartoon Network
 cielo.it | cielo
+cine34.it | IT - Cine34
+classcnbc.it | IT - Class CNBC
+classica.it | IT - Classica
+cnbc.it | IT - CNBC
+cnnintl.it | IT - CNN Intl
+comedycentral.it | IT - Comedy Central
+dazn1.it | IT - DAZN 1
+dazn2.it | IT - DAZN 2
+deajunior.it | IT - DeAJunior
+deakids.it | IT - DeAKids
+deejaytv.it | IT - Deejay TV
+discovery.it | IT - Discovery
+discoverychannel.it | IT - Discovery Channel
+discoveryturbo.it | IT - Discovery Turbo
+disneyjr.it | IT - Disney Jr
+dmax.it | IT - DMAX
 ducktv.ch | ducktv
 eSportsONE.ch | eSportsONE
+equtv.it | IT - EQUtv
+euronews.it | IT - Euronews
+eurosport.it | IT - Eurosport
+eurosport2.it | IT - Eurosport 2
+event-24220 | IT - ZONA DAZN 2
+focus.it | IT - Focus
 folx.tv.ch | folx.tv
+foodnetwork.it | IT - Food Network
+foxbusiness.it | IT - Fox Business
+foxnews.it | IT - Fox News
+france24english.it | IT - France 24 English
+france24francais.it | IT - France 24 Francais
 franceinfo.ch | franceinfo
+gamberorosso.it | IT - Gambero Rosso
+giallo.it | IT - GIALLO
+giallotv.it | IT - Giallo TV
 histoire.ch | histoire
+history.it | IT - History
+horsetv.it | IT - Horse TV
 i24.News.Français.ch | i24 News Français
 i24.News.ch | i24 News
-i24news.it | IT - i24news
 infosport+.ch | infosport+
+intertv.it | IT - Inter TV
+iris.it | IT - Iris
+italia1.it | IT - Italia 1
+italia2.it | IT - Italia 2
 kabel.eins.CLASSICS.ch | kabel eins CLASSICS
 kabel.eins.Doku.ch | kabel eins Doku
+kickin.it | IT - Kickin
 la.chaîne.météo.ch | la chaîne météo
+la5.it | IT - La 5
+la7.it | IT - LA7
+la7cinema.it | IT - LA7CINEMA
+la7d.it | IT - LA7D
+mediasetextra.it | IT - Mediaset Extra
+mediasetitalia2.it | IT - Mediaset Italia2
+mediasetitaliaamerica.it | IT - Mediaset Italia America
+mediasetitaliaaustraliaeasia.it | IT - Mediaset Italia Australia e Asia
+mediasetitaliaeuropaeafrica.it | IT - Mediaset Italia Europa e Africa
+milantv.it | IT - Milan TV
 musig24.ch | musig24
 myZenTV.4K.ch | myZenTV 4K
 n-tv.ch | n-tv
+nhkworldtv.it | IT - NHK World TV
+nickelodeon.it | IT - Nickelodeon
+nickjr.it | IT - Nick Jr
+nove.it | IT - NOVE
 oneplus.ch | oneplus
+radiofreccia.it | IT - RADIOFRECCIA
+radioitalialive.it | IT - Radio Italia Live
+radioitaliatrendtv.it | IT - Radio Italia Trend Tv
+radioitaliatv.it | IT - Radio Italia TV
+radionorbatv.it | IT - RADIONORBA TV
+rai1.it | IT - Rai 1
+rai1101.it | IT - Rai 1 101
+rai2.it | IT - Rai 2
+rai2102.it | IT - Rai 2 102
+rai3.it | IT - Rai 3
+rai3103.it | IT - Rai 3 103
+rai4.it | IT - Rai 4
+rai45021.it | IT - Rai 4 5021
+rai5.it | IT - Rai 5
+rai55023.it | IT - Rai 5 5023
+raigulp.it | IT - Rai Gulp
+raigulp5042.it | IT - Rai Gulp 5042
+raimovie.it | IT - Rai Movie
+raimovie5024.it | IT - Rai Movie 5024
+rainews24.it | IT - Rai News 24
+rainews24508.it | IT - Rai News 24 508
+raipremium.it | IT - Rai Premium
+raipremium5025.it | IT - Rai Premium 5025
+raisport.it | IT - RAI Sport
+raisport227.it | IT - RAI Sport 227
+raistoria.it | IT - Rai Storia
+raistoria5054.it | IT - Rai Storia 5054
+raiyoyo.it | IT - Rai Yoyo
+raiyoyo5043.it | IT - Rai Yoyo 5043
 regioTVplus.ch | regioTVplus
+rete4.it | IT - Rete 4
+rmc.it | IT - RMC
 rrotv.ch | rrotv
+rtl1025.it | IT - RTL 102.5
+sadogslife.it | IT - sADogsLife
+sanmarinortv.it | IT - San Marino RTV
 sixx.ch | sixx
 sky.TG.24.ch | sky TG 24
+skyadventure.it | IT - Sky Adventure
+skyarte.it | IT - Sky Arte
+skyatlantic.it | IT - Sky Atlantic
+skycinemaaction.it | IT - Sky Cinema Action
+skycinemacollection.it | IT - Sky Cinema Collection
+skycinemacomedy.it | IT - Sky Cinema Comedy
+skycinemadrama.it | IT - Sky Cinema Drama
+skycinemadue.it | IT - Sky Cinema Due
+skycinemafamily.it | IT - Sky Cinema Family
+skycinemaromance.it | IT - Sky Cinema Romance
+skycinemastories.it | IT - Sky Cinema Stories
+skycinemasuspense.it | IT - Sky Cinema Suspense
+skycinemauno.it | IT - Sky Cinema Uno
+skyclassica.it | IT - Sky Classica
+skycollection.it | IT - Sky Collection
+skycrime.it | IT - Sky Crime
+skydocumentaries.it | IT - Sky Documentaries
+skyinvestigation.it | IT - Sky Investigation
+skynature.it | IT - Sky Nature
+skynews.it | IT - Sky News
+skyserie.it | IT - Sky Serie
+skysport.it | IT - Sky Sport
+skysport24.it | IT - Sky Sport24
+skysport251.it | IT - Sky Sport 251
+skysport252.it | IT - Sky Sport 252
+skysport253.it | IT - Sky Sport 253
+skysport254.it | IT - Sky Sport 254
+skysport255.it | IT - Sky Sport 255
+skysport256.it | IT - Sky Sport 256
+skysportarena.it | IT - Sky Sport Arena
+skysportbasket.it | IT - Sky Sport Basket
+skysportcalcio.it | IT - Sky Sport Calcio
+skysportf1.it | IT - Sky Sport F1
+skysportgolf.it | IT - Sky Sport Golf
+skysportlegend.it | IT - Sky Sport Legend
+skysportmax.it | IT - Sky Sport Max
+skysportmix.it | IT - Sky Sport Mix
+skysportmotogp.it | IT - Sky Sport MotoGP
+skysportnba.it | IT - Sky Sport NBA
+skysporttennis.it | IT - Sky Sport Tennis
+skytg24.it | IT - Sky TG24
+skyuno.it | IT - Sky Uno
+skyvoices.it | IT - Sky Voices
+solocalcio.it | IT - Solocalcio
+solocalcioit.it | IT - Solocalcioit
+sportitalia.it | IT - Sportitalia
+sporttv.it | IT - Sport TV
+stingraytotalhits.it | IT - Stingray Total Hits
+super!.it | IT - Super!
+supertennis.it | IT - SuperTennis
 teleSUR.ch | teleSUR
+tgcom24.it | IT - TgCom24
+topcrime.it | IT - TOPcrime
+topcrime168.it | IT - TOPcrime 168
 travelxp.ch | travelxp
+trmh24.it | IT - TRM h24
 tv.breizh.ch | tv breizh
+tv2000.it | IT - TV2000
+tv8.it | IT - TV8
+uniresat.it | IT - UnireSat
+value24tv.it | IT - VALUE 24 TV
+virginradio.it | IT - Virgin Radio
+watchscream.it | IT - WatchSCREAM
