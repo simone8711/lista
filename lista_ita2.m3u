@@ -99,9 +99,9 @@ https://5f11919dca3bd.streamlock.net/donnatv/donnatv/playlist.m3u8
 https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
 #EXTINF:-1 tvg-name="Italian Fishing TV" tvg-logo="https://i.imgur.com/Q0jHCdC.png" tvg-id="IT600001L6" tvg-chno="4516" group-title="Italy",Italian Fishing TV
 https://fms.premio.link/fishingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="CacciaePesca.it" tvg-name="Caccia e Pesca" tvg-logo="https://i.imgur.com/uZr0cXB.png" group-title="Italy",Caccia e Pesca
+#EXTINF:-1 tvg-id="Caccia.e.PESCA.it" tvg-name="Caccia e Pesca" tvg-logo="https://i.imgur.com/uZr0cXB.png" group-title="Italy",Caccia e Pesca
 http://102.129.186.182:81/cacciapesca/index.m3u8
-#EXTINF:-1 tvg-id="PescaeCaccia.it" tvg-name="Pesca e Caccia" tvg-logo="https://i.imgur.com/nW5dJBl.png" group-title="Italy",Pesca e Caccia
+#EXTINF:-1 tvg-id="Caccia.e.PESCA.it" tvg-name="Caccia e PESCA" tvg-logo="https://i.imgur.com/nW5dJBl.png" group-title="Italy",Pesca e Caccia
 http://102.129.186.182:81/pescacaccia/index.m3u8
 #EXTINF:-1 tvg-id="RSI.La.1.ch" tvg-name="RSI La 1" tvg-logo="https://i.imgur.com/j8ogbli.png" group-title="Italy",RSI La 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
