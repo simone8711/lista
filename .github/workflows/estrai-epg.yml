@@ -19,10 +19,9 @@ jobs:
       - name: Estrai epg.xml da epg.xml.gz
         run: gunzip -kf epg.xml.gz
 
-      - name: Salva epg.xml su GitHub
-        run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
-          git add epg.xml
-          git commit -m "Aggiorna epg.xml" || exit 0
-          git push
+      - name: Pubblica epg.xml su Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: epg-live
+          name: EPG XML Diretto
+          files: epg.xml
