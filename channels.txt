@@ -595,7 +595,6 @@ ITBA3300024IU | Bizzarro Movies
 ITBA3300025F5 | Bloomberg TV+
 ITBA33000374G | 5-Minuti Creativi
 ITBA3300041LY | Trace Urban
-ITBA3300042HE | Trace Latina
 ITBA3300046KE | WildEarth
 ITBA33000478X | WaterBear
 ITBA3300048YJ | Trailers
@@ -613,7 +612,6 @@ ITBC2100001G9 | Vevo Pop
 ITBC210000200 | Vevo '90s &amp; '00s
 ITBC3000002WL | Pluto TV Film Commedia
 ITBC3000003CT | Pluto TV Film Azione
-ITBC3000007XK | Salto Ostacoli
 ITBC35000016T | wedotv Big Stories
 ITBC3500002SJ | Teen Vee
 ITBC400001LX | Action Movie Channel
@@ -633,7 +631,6 @@ ITBD1400003D0 | Cinemadame
 ITBD1500002NL | La 7
 ITBD1900001R7 | Martial Universe - La Serie Completa
 ITBD1900010JL | Vevo '70s &amp; '80s
-ITBD2300001MT | RBN
 ITBD29000015E | World Poker Tour
 ITBD300001GI | Move - Sportivi in Viaggio
 ITBD3200001VR | Christmas Time
