@@ -1,0 +1,28 @@
+name: Estrai EPG XML
+
+on:
+  push:
+    paths:
+      - 'epg.xml.gz'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  decompress:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica repository
+        uses: actions/checkout@v4
+
+      - name: Estrai epg.xml da epg.xml.gz
+        run: gunzip -kf epg.xml.gz
+
+      - name: Salva epg.xml su GitHub
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add epg.xml
+          git commit -m "Aggiorna epg.xml" || exit 0
+          git push
