@@ -473,7 +473,6 @@ IT1800008RR | Winter Vibes
 IT18000098G | The Boat Show
 IT1900005OP | Cozy Vibes
 IT1900006GN | Storm Vibes
-IT2000002D1 | CAR CITY ADVENTURES
 IT2000003B8 | Vita Da Strega
 IT20000053A | Tennis+
 IT2100001EZ | NatureTime
@@ -492,7 +491,7 @@ IT2600006JG | Film Asiatici - Rakuten TV
 IT2600007WQ | Commedia - Rakuten TV
 IT2600008RA | Serie Crime - Rakuten TV
 IT2600009QD | Euronews IN DIRETTA
-IT2600010E0 | 100% Natale - Rakuten TV
+IT2600010E0 | Family - Rakuten TV
 IT2600011K1 | Radio Italianissima
 IT2600014Z6 | BeJoy Kids
 IT2700002ZN | Class CNBC
